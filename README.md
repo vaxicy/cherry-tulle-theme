@@ -43,7 +43,7 @@ Cherry Tulle is a vintage floral palette: a deep black-cherry frame, a dusty mau
 
 | Browser | Introduction |
 |:-:|:-:|
-| <img src="https://raw.githubusercontent.com/vaxicy/cherry-tulle-theme/main/store-assets/screenshots/en/screenshot-1-browser.png" width="420" alt="Cherry Tulle Theme new tab"> | <img src="https://raw.githubusercontent.com/vaxicy/cherry-tulle-theme/main/store-assets/screenshots/en/screenshot-2-introduction.png" width="420" alt="Cherry Tulle Theme palette"> |
+| <img src="https://raw.githubusercontent.com/vaxicy/cherry-tulle-theme/main/store-assets/screenshots/en/screenshot-1-browser.png?v=3" width="420" alt="Cherry Tulle Theme new tab"> | <img src="https://raw.githubusercontent.com/vaxicy/cherry-tulle-theme/main/store-assets/screenshots/en/screenshot-2-introduction.png?v=3" width="420" alt="Cherry Tulle Theme palette"> |
 
 ## Installation
 
