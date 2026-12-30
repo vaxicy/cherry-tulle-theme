@@ -1,0 +1,123 @@
+{
+  "slug": "cherry-tulle-theme",
+  "name": "Cherry Tulle Theme",
+  "version": "1.0.0",
+  "description": "A vintage floral Chrome theme with a deep black-cherry frame, a dusty mauve toolbar and an ivory New Tab Page.",
+  "store_description": "Cherry Tulle is a vintage Chrome theme with a deep black-cherry frame, a dusty mauve toolbar and an ivory New Tab Page. Crimson accents give it a soft floral warmth, while deep ink keeps tabs, bookmarks and icons readable. Solid colors only, no wallpaper.",
+  "overview": "Cherry Tulle is a vintage floral palette: a deep black-cherry frame, a dusty mauve toolbar and an ivory page, with crimson accents like an orchid petal.",
+  "github": {
+    "slug": "vaxicy/cherry-tulle-theme",
+    "description": "A vintage floral Chrome theme with a deep black-cherry frame, a dusty mauve toolbar and an ivory New Tab Page."
+  },
+  "manifest": {
+    "theme": {
+      "colors": {
+        "frame": [77, 11, 47],
+        "frame_inactive": [165, 46, 76],
+        "toolbar": [185, 130, 162],
+        "tab_text": [58, 6, 35],
+        "tab_background_text": [241, 238, 229],
+        "tab_background_text_inactive": [185, 130, 162],
+        "bookmark_text": [58, 6, 35],
+        "toolbar_text": [58, 6, 35],
+        "toolbar_button_icon": [58, 6, 35],
+        "omnibox_background": [241, 238, 229],
+        "omnibox_text": [58, 6, 35],
+        "ntp_background": [241, 238, 229],
+        "ntp_text": [58, 6, 35],
+        "ntp_link": [165, 46, 76],
+        "ntp_header": [165, 46, 76],
+        "button_background": [165, 46, 76],
+        "button_background_secondary": [185, 130, 162]
+      },
+      "properties": {
+        "ntp_logo_alternate": 1,
+        "ntp_single_row_shortcuts": true
+      },
+      "color_scheme": "light",
+      "default_color_scheme": "light"
+    }
+  },
+  "palette": [
+    {"name": "Black Cherry", "hex": "#4D0B2F", "role": "Frame", "ink": "#F1EEE5"},
+    {"name": "Crimson Orchid", "hex": "#A52E4C", "role": "Buttons and accent", "ink": "#F1EEE5"},
+    {"name": "Dusty Mauve", "hex": "#B982A2", "role": "Toolbar", "ink": "#3A0623"},
+    {"name": "Ivory Lace", "hex": "#F1EEE5", "role": "New Tab page", "ink": "#3A0623"},
+    {"name": "Deep Ink", "hex": "#3A0623", "role": "Text", "ink": "#F1EEE5"}
+  ],
+  "logo": {
+    "selected": "06",
+    "tokens": {
+      "cherry": "#4D0B2F",
+      "crimson": "#A52E4C",
+      "mauve": "#B982A2",
+      "ivory": "#F1EEE5",
+      "ink": "#3A0623"
+    },
+    "candidates": [
+      {
+        "id": "01",
+        "name": "tulle-net",
+        "description": "Layered ivory and mauve tulle diamonds on black cherry",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 256 256'><rect x='44' y='44' width='168' height='168' rx='24' fill='{cherry}'/><path d='M128 62 L194 128 L128 194 L62 128 Z' fill='{ivory}'/><path d='M128 86 L170 128 L128 170 L86 128 Z' fill='{mauve}'/><path d='M128 106 L150 128 L128 150 L106 128 Z' fill='{crimson}'/><circle cx='128' cy='128' r='7' fill='{ivory}'/></svg>"
+      },
+      {
+        "id": "02",
+        "name": "cherry-pair",
+        "description": "A pair of ivory cherries with mauve stems and a crimson dot",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 256 256'><rect x='44' y='44' width='168' height='168' rx='24' fill='{cherry}'/><path d='M98 130 C104 96 130 78 158 84 L154 94 C132 90 114 104 108 132 Z' fill='{ivory}'/><path d='M160 134 C154 104 140 90 124 88 L126 98 C138 100 148 112 152 136 Z' fill='{mauve}'/><path d='M134 82 C150 60 180 58 192 68 C178 90 152 94 134 82 Z' fill='{mauve}'/><circle cx='98' cy='154' r='26' fill='{ivory}'/><circle cx='158' cy='158' r='26' fill='{ivory}'/><circle cx='158' cy='158' r='10' fill='{crimson}'/></svg>"
+      },
+      {
+        "id": "03",
+        "name": "orchid-speckle",
+        "description": "An ivory orchid petal with crimson and mauve speckles",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 256 256'><rect x='44' y='44' width='168' height='168' rx='24' fill='{cherry}'/><path d='M128 62 C158 78 186 104 186 138 C186 176 160 198 128 198 C96 198 70 176 70 138 C70 104 98 78 128 62 Z' fill='{ivory}'/><circle cx='108' cy='118' r='12' fill='{crimson}'/><circle cx='150' cy='134' r='15' fill='{mauve}'/><circle cx='124' cy='166' r='9' fill='{crimson}'/><circle cx='152' cy='100' r='6' fill='{crimson}'/></svg>"
+      },
+      {
+        "id": "04",
+        "name": "tulle-ribbon",
+        "description": "Two crossed sheer bands with a crimson centre knot",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 256 256'><rect x='44' y='44' width='168' height='168' rx='24' fill='{cherry}'/><path d='M56 100 L200 64 L200 104 L56 140 Z' fill='{ivory}'/><path d='M56 116 L200 152 L200 192 L56 156 Z' fill='{mauve}'/><rect x='112' y='106' width='32' height='44' rx='8' fill='{crimson}'/></svg>"
+      },
+      {
+        "id": "05",
+        "name": "lace-fan",
+        "description": "A Victorian lace fan in ivory and mauve with a crimson pivot",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 256 256'><rect x='44' y='44' width='168' height='168' rx='24' fill='{cherry}'/><path d='M128 196 L60 150 A78 78 0 0 1 196 150 Z' fill='{ivory}'/><path d='M128 196 L84 152 A50 50 0 0 1 172 152 Z' fill='{mauve}'/><circle cx='128' cy='196' r='10' fill='{crimson}'/></svg>"
+      },
+      {
+        "id": "06",
+        "name": "lace-rosette",
+        "description": "A mauve four-petal rosette with an ivory diamond",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 256 256'><rect x='44' y='44' width='168' height='168' rx='24' fill='{cherry}'/><path d='M128 62 C146 94 166 114 194 128 C166 142 146 162 128 194 C110 162 90 142 62 128 C90 114 110 94 128 62 Z' fill='{mauve}'/><path d='M128 92 L164 128 L128 164 L92 128 Z' fill='{ivory}'/><circle cx='128' cy='128' r='12' fill='{crimson}'/></svg>"
+      }
+    ]
+  },
+  "screenshot": {
+    "source": "",
+    "size": [1080, 642],
+    "redactions": [],
+    "output_size": [1280, 800],
+    "fit": "stretch"
+  },
+  "store_assets": {
+    "background": "#D9D3C6",
+    "intro_kicker": "A VINTAGE FLORAL PALETTE",
+    "intro_title": "Cherry Tulle Theme",
+    "intro_subtitle": "Deep black cherry, dusty mauve and ivory lace.",
+    "intro_footer": "Native Chrome interface · Solid colors · No wallpaper required",
+    "small": {
+      "title": "Cherry Tulle",
+      "copy": "A soft, vintage browser.",
+      "kicker": "CHROME THEME"
+    },
+    "wide": {
+      "title": "Cherry<br>Tulle",
+      "copy": "Black-cherry frame. Dusty mauve toolbar.<br>Ivory lace page.",
+      "kicker": "CHROME THEME"
+    }
+  },
+  "paths": {
+    "upload_zip": "D:/迅雷下载/vibe coding/cherry-tulle-theme-1.0.0.zip"
+  }
+}
