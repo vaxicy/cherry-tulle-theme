@@ -14,12 +14,12 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/vaxicy/cherry-tulle-theme/main/store-assets/promo/1400x560.png?v=1" alt="Cherry Tulle Theme promo" width="700">
+  <img src="https://raw.githubusercontent.com/vaxicy/cherry-tulle-theme/main/store-assets/promo/1400x560.png?v=2" alt="Cherry Tulle Theme promo" width="700">
 </p>
 
 ## Overview
 
-Cherry Tulle is a vintage floral palette: a deep black-cherry frame, a dusty mauve toolbar and an ivory page, with crimson accents like an orchid petal.
+Cherry Tulle is a vintage floral palette: a deep black-cherry frame, a dusty mauve toolbar and a pastel-rose page, with crimson accents like an orchid petal.
 
 ## Design Concept
 
