@@ -2,12 +2,12 @@
   "slug": "cherry-tulle-theme",
   "name": "Cherry Tulle Theme",
   "version": "1.0.0",
-  "description": "A vintage floral Chrome theme with a deep black-cherry frame, a dusty mauve toolbar and an ivory New Tab Page.",
-  "store_description": "Cherry Tulle is a vintage Chrome theme with a deep black-cherry frame, a dusty mauve toolbar and an ivory New Tab Page. Crimson accents give it a soft floral warmth, while deep ink keeps tabs, bookmarks and icons readable. Solid colors only, no wallpaper.",
-  "overview": "Cherry Tulle is a vintage floral palette: a deep black-cherry frame, a dusty mauve toolbar and an ivory page, with crimson accents like an orchid petal.",
+  "description": "A vintage floral Chrome theme with a deep black-cherry frame, a dusty mauve toolbar and a pastel-rose New Tab Page.",
+  "store_description": "Cherry Tulle is a vintage Chrome theme with a deep black-cherry frame, a dusty mauve toolbar and a pastel-rose New Tab Page. Crimson accents give it a soft floral warmth, while deep ink keeps tabs, bookmarks and icons readable. Solid colors only, no wallpaper.",
+  "overview": "Cherry Tulle is a vintage floral palette: a deep black-cherry frame, a dusty mauve toolbar and a pastel-rose page, with crimson accents like an orchid petal.",
   "github": {
     "slug": "vaxicy/cherry-tulle-theme",
-    "description": "A vintage floral Chrome theme with a deep black-cherry frame, a dusty mauve toolbar and an ivory New Tab Page."
+    "description": "A vintage floral Chrome theme with a deep black-cherry frame, a dusty mauve toolbar and a pastel-rose New Tab Page."
   },
   "manifest": {
     "theme": {
@@ -23,7 +23,7 @@
         "toolbar_button_icon": [58, 6, 35],
         "omnibox_background": [241, 238, 229],
         "omnibox_text": [58, 6, 35],
-        "ntp_background": [241, 238, 229],
+        "ntp_background": [242, 201, 218],
         "ntp_text": [58, 6, 35],
         "ntp_link": [165, 46, 76],
         "ntp_header": [165, 46, 76],
@@ -42,7 +42,8 @@
     {"name": "Black Cherry", "hex": "#4D0B2F", "role": "Frame", "ink": "#F1EEE5"},
     {"name": "Crimson Orchid", "hex": "#A52E4C", "role": "Buttons and accent", "ink": "#F1EEE5"},
     {"name": "Dusty Mauve", "hex": "#B982A2", "role": "Toolbar", "ink": "#3A0623"},
-    {"name": "Ivory Lace", "hex": "#F1EEE5", "role": "New Tab page", "ink": "#3A0623"},
+    {"name": "Pastel Rose", "hex": "#F2C9DA", "role": "New Tab page", "ink": "#3A0623"},
+    {"name": "Ivory Lace", "hex": "#F1EEE5", "role": "Omnibox", "ink": "#3A0623"},
     {"name": "Deep Ink", "hex": "#3A0623", "role": "Text", "ink": "#F1EEE5"}
   ],
   "logo": {
@@ -104,7 +105,7 @@
     "background": "#D9D3C6",
     "intro_kicker": "A VINTAGE FLORAL PALETTE",
     "intro_title": "Cherry Tulle Theme",
-    "intro_subtitle": "Deep black cherry, dusty mauve and ivory lace.",
+    "intro_subtitle": "Deep black cherry, dusty mauve and pastel rose.",
     "intro_footer": "Native Chrome interface · Solid colors · No wallpaper required",
     "small": {
       "title": "Cherry Tulle",
@@ -113,7 +114,7 @@
     },
     "wide": {
       "title": "Cherry<br>Tulle",
-      "copy": "Black-cherry frame. Dusty mauve toolbar.<br>Ivory lace page.",
+      "copy": "Black-cherry frame. Dusty mauve toolbar.<br>Pastel-rose page.",
       "kicker": "CHROME THEME"
     }
   },

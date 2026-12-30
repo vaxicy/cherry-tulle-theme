@@ -4,7 +4,7 @@
 
 <h1 align="center">Cherry Tulle Theme</h1>
 
-<p align="center">A vintage floral Chrome theme with a deep black-cherry frame, a dusty mauve toolbar and an ivory New Tab Page.</p>
+<p align="center">A vintage floral Chrome theme with a deep black-cherry frame, a dusty mauve toolbar and a pastel-rose New Tab Page.</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/manifest-v3-333333" alt="Manifest V3">
@@ -28,13 +28,14 @@ Cherry Tulle is a vintage floral palette: a deep black-cherry frame, a dusty mau
 | Black Cherry | `#4D0B2F` | Frame |
 | Crimson Orchid | `#A52E4C` | Buttons and accent |
 | Dusty Mauve | `#B982A2` | Toolbar |
-| Ivory Lace | `#F1EEE5` | New Tab page |
+| Pastel Rose | `#F2C9DA` | New Tab page |
+| Ivory Lace | `#F1EEE5` | Omnibox |
 | Deep Ink | `#3A0623` | Text |
 
 ## Features
 
 - Pure color, no wallpaper, no textures, no gradients
-- Deep black-cherry frame with a dusty mauve toolbar and an ivory New Tab page
+- Deep black-cherry frame with a dusty mauve toolbar and a pastel-rose New Tab page
 - Deep ink keeps tabs, bookmarks and icons readable
 - No scripts, no permissions, no data collection
 
@@ -52,7 +53,7 @@ Cherry Tulle is a vintage floral palette: a deep black-cherry frame, a dusty mau
 
 ## Store listing copy
 
-> Cherry Tulle is a vintage Chrome theme with a deep black-cherry frame, a dusty mauve toolbar and an ivory New Tab Page. Crimson accents give it a soft floral warmth, while deep ink keeps tabs, bookmarks and icons readable. Solid colors only, no wallpaper.
+> Cherry Tulle is a vintage Chrome theme with a deep black-cherry frame, a dusty mauve toolbar and a pastel-rose New Tab Page. Crimson accents give it a soft floral warmth, while deep ink keeps tabs, bookmarks and icons readable. Solid colors only, no wallpaper.
 
 ## Project structure
 

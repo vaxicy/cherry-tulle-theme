@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "version": "1.0.0",
   "name": "Cherry Tulle Theme",
-  "description": "A vintage floral Chrome theme with a deep black-cherry frame, a dusty mauve toolbar and an ivory New Tab Page.",
+  "description": "A vintage floral Chrome theme with a deep black-cherry frame, a dusty mauve toolbar and a pastel-rose New Tab Page.",
   "icons": {
     "128": "logo/logo.png"
   },
@@ -64,9 +64,9 @@
         35
       ],
       "ntp_background": [
-        241,
-        238,
-        229
+        242,
+        201,
+        218
       ],
       "ntp_text": [
         58,
